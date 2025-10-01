@@ -784,6 +784,6 @@ If you find this tool helpful, please consider giving it a star on GitHub! It he
 
 ---
 
-**Last Updated:** October 2024  
+**Last Updated:** October 2025  
 **Version:** 1.0.0  
 **Tested On:** Windows 10/11, macOS Monterey+, Ubuntu 20.04+
