@@ -104,21 +104,9 @@ This naming convention ensures the script can detect labels and organize process
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/BanglaGuard-Dataset-Preprocessor.git
+git clone https://github.com/mirzanaeembeg/BanglaGuard-Dataset-Preprocessor.git
 cd BanglaGuard-Dataset-Preprocessor
 ````
-
-2. **Install dependencies:**
-
-```bash
-pip install -r requirements.txt
-```
-
-3. **(Optional) Test with sample data:**
-
-```bash
-cp -r sample_raw/* raw/
-```
 
 ---
 
@@ -237,6 +225,3 @@ If you use this tool in your research, please consider citing:
 > “BanglaGuard: A Multimodal Deep Learning Approach for Audio-Visual Detection and Classification of Unsafe Content in Bangla YouTube Kids Videos.”
 
 ---
-
-```
-
