@@ -743,26 +743,20 @@ You are free to:
 
 If you use this tool in your research, please consider citing:
 
-```bibtex
-@misc{banglaguard2024,
-  title={BanglaGuard: A Multimodal Deep Learning Approach for Audio-Visual Detection and Classification of Unsafe Content in Bangla YouTube Kids Videos},
-  author={[Your Name]},
-  year={2024},
-  url={https://github.com/mirzanaeembeg/BanglaGuard-Dataset-Preprocessor}
-}
+```
+  "BanglaGuard: A Multimodal Deep Learning Approach for Audio-Visual Detection and Classification of Unsafe Content in Bangla YouTube Kids Videos"
+  (Research on going, not published yet.)
 ```
 
 ---
 
 ## 📧 Contact
 
-**Project Maintainer:** [Your Name]
+**Project Maintainer:** [Mirza Naeem Beg]
 
 For questions, issues, or contributions:
 - **GitHub Issues:** [Create an issue](https://github.com/mirzanaeembeg/BanglaGuard-Dataset-Preprocessor/issues)
-- **Email:** [Your Email]
-- **Research Project:** [Your Institution/Department]
-
+- **Email:** [mirzanaeem278@gmail.com]
 ---
 
 ## 🤝 Contributing
